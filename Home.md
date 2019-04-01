@@ -13,3 +13,5 @@ most within the given range.
 provided range.
 
 A diagram showing the flow of data within the application is presented below.
+
+![](https://cdn.discordapp.com/attachments/541078751287443456/561355738765852683/diagrams.jpg)
