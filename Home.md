@@ -1,4 +1,9 @@
-Welcome to the File-and-Database-Management-Project-2 wiki!
+Welcome to the File-and-Database-Management-Project-2 wiki! 
+
+This project was created in collaboration with:
+* Anastasia Borissova 
+* Christina Mu Du
+* Mahin Doshi 
 
 ## General Overview
 
